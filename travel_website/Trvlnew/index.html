@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="details.css"> 
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1 style="color: bisque;font-size:40px;">&nbsp;LION Travels</h1>
+            </div>
+            <nav>
+                <div class="topright">
+                    <div class="navbutton">
+                        <a href="index.html">Home</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="chouse.html">Book tickets</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="signin.html">Signin</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="fedback.html">Feedback</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="aboutus.html">About-us</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="sign-up.html">Signup</a>
+                    </div>
+                    <div class="navbutton">
+                        <a href="mailto: abc@example.com">Contact Us</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    
+        <main>
+            <marquee behavior="alternate" direction="left">20% off on using code Buddy</marquee>
+
+            <h1 style="color: rgb(13, 14, 13);font-size:40px; text-align: center;">&nbsp;LION Travels</h1>
+            
+            <h1 style="color: rgb(230, 228, 222);font-size:40px; text-align:end; font-family: Georgia, 'Times New Roman', Times, serif;">“Life is short and the <br> world is wide.” </h1>
+            <h1 style="padding-left: 20px;color: rgb(10, 10, 10);font-size:40px; text-align:left; font-family: Georgia, 'Times New Roman', Times, serif;">We provide the<br> best experience <br> To reach your <br>Destination</h1>
+            
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="btn1" id="openModal">Itinerary Planner</button>
+            </div>
+        </main>
+       
+        <footer>
+
+        </footer>
+    </div>
+
+    <!-- Modal Structure -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Travel Details</h2>
+            <form id="travelForm">
+                <label for="destination">Destination:</label>
+                <input type="text" id="destination" name="destination" required placeholder="Enter City">
+
+                <label for="startDate">Start Date:</label>
+                <input type="date" id="startDate" name="startDate" required>
+
+                <label for="endDate">End Date:</label>
+                <input type="date" id="endDate" name="endDate" required>
+
+                <label for="group">Travelling with:</label>
+                <select id="group" name="group" required>
+                    <option value="">Select your group</option>
+                    <option value="solo">Solo</option>
+                    <option value="couple">Couple</option>
+                    <option value="family">Family</option>
+                    <option value="friends">Friends</option>
+                </select>
+
+                <label for="interests">Interests:</label>
+                <select id="interests" name="interests" required>
+                    <option value="">Select your interests</option>
+                    <option value="adventure">Adventure</option>
+                    <option value="relaxation">Relaxation</option>
+                    <option value="culture">Culture</option>
+                    <option value="food">Food</option>
+                    <option value="nature">Nature</option>
+                </select>
+
+                <label for="budget">Budget (in INR):</label>
+                <input type="text" id="budget" name="budget" required>
+
+                <button type="submit">Generate Itinerary</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
